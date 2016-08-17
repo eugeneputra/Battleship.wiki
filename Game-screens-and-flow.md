@@ -19,11 +19,11 @@ After placing the ships, players got the chance to launch their weapon
 
 ![miss](http://www.mobygames.com/images/shots/l/349139-battleship-game-gear-screenshot-the-enemy-misses.png)
 ![map hit](http://www.mobygames.com/images/shots/l/349140-battleship-game-gear-screenshot-this-time-they-hit.png)
-![hit](http://www.mobygames.com/images/shots/l/349137-battleship-game-gear-screenshot-a-hit.png)
+
 
 
 Players will take turns with the computer to launch their weapon. If a ship got hit, there will be some animation shown.
-
+![hit](http://www.mobygames.com/images/shots/l/349137-battleship-game-gear-screenshot-a-hit.png)
 ![flame](http://www.mobygames.com/images/shots/l/349141-battleship-game-gear-screenshot-a-ship-goes-down-in-flames.png)
 
 ![report](http://www.mobygames.com/images/shots/l/349142-battleship-game-gear-screenshot-the-battle-report.png)
