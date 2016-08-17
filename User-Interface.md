@@ -1,2 +1,12 @@
-For any of the
-screens you have noted, describe the details. Be particular for the ingame interaction the player does
+## Intro / Splash Screen
+Introduction/Splash Screen shows some brief animation about the story of the Battleship game.
+## Main menu
+
+## Option
+
+## In Game
+safd
+## High Score
+sf
+## Credits
+safd
