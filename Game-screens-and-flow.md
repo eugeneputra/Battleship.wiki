@@ -17,9 +17,10 @@ Players will be greeted with a screen to decide where to place their ships
 ![missile ](http://www.mobygames.com/images/shots/l/349136-battleship-game-gear-screenshot-the-rim-66-on-the-other-hand.png)
 After placing the ships, players got the chance to launch their weapon
 
-![hit](http://www.mobygames.com/images/shots/l/349137-battleship-game-gear-screenshot-a-hit.png)
-![map hit](http://www.mobygames.com/images/shots/l/349140-battleship-game-gear-screenshot-this-time-they-hit.png)
 ![miss](http://www.mobygames.com/images/shots/l/349139-battleship-game-gear-screenshot-the-enemy-misses.png)
+![map hit](http://www.mobygames.com/images/shots/l/349140-battleship-game-gear-screenshot-this-time-they-hit.png)
+![hit](http://www.mobygames.com/images/shots/l/349137-battleship-game-gear-screenshot-a-hit.png)
+
 
 Players will take turns with the computer to launch their weapon. If a ship got hit, there will be some animation shown.
 
