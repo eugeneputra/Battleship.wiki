@@ -1,2 +1,27 @@
 Show the basic screens of the game and how a player can get between each. For example, show the
 intro/splash screen, main menu, options, in-game, high-score, closing credits, etc
+
+### Intro screen
+
+***
+
+![front](http://www.mobygames.com/images/shots/l/349132-battleship-game-gear-screenshot-title-screen.png) 
+Player can choose to start the game or to enter the code menu.
+### In-game screen
+
+***
+
+![place ships](http://www.mobygames.com/images/shots/l/349134-battleship-game-gear-screenshot-placing-the-flotilla.png)
+Players will be greeted with a screen to decide where to place their ships
+
+![missile ](http://www.mobygames.com/images/shots/l/349136-battleship-game-gear-screenshot-the-rim-66-on-the-other-hand.png)
+After placing the ships, players got the chance to launch their weapon
+
+
+Players will take turns with the computer to launch their weapon. If a ship got hit, there will be some animation shown.
+
+
+
+
+
+
