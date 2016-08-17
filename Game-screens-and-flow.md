@@ -1,7 +1,8 @@
 ## Intro / Splash Screen
-Introduction/Splash Screen shows some brief animation about the story of the Battleship game.
+This screen shows an animation about the background story of the game. 
+After the animation finished, user will be dragged to main menu.
 ## Main menu
-
+In this screen user have to choose 
 ## Option
 
 ## In Game
