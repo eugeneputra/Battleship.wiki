@@ -6,7 +6,7 @@ intro/splash screen, main menu, options, in-game, high-score, closing credits, e
 ***
 
 ![front](http://www.mobygames.com/images/shots/l/349132-battleship-game-gear-screenshot-title-screen.png) 
-Player can choose to start the game or to enter the code menu.
+Title screen
 ### In-game screen
 
 ***
