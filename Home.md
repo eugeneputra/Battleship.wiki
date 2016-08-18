@@ -1,6 +1,6 @@
 # Battleship
 
 Created by
-Carlos\n
-Eugene\n
+Carlos,
+Eugene,
 Nathan
