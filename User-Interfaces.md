@@ -1,9 +1,9 @@
 ### Intro screen
 
 ***
-
-![front](http://www.mobygames.com/images/shots/l/349132-battleship-game-gear-screenshot-title-screen.png) 
 Title screen
+![front](http://www.mobygames.com/images/shots/l/349132-battleship-game-gear-screenshot-title-screen.png) 
+
 ### In-game screen
 
 ***
