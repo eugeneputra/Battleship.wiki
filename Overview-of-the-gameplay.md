@@ -1,1 +1,3 @@
 A very short description of the story, target platform, visual style and audio style.
+
+Battleship is a guessing game for two person. The objectives of this game is to sink the opponent entire fleet before they player fleet first. For the first time this game was popularised, it only used pencil and paper to play. There were several updates for the platform of this game, until 1993 this game was released in NES, Sega Game Gear, and Phillips CD-i. 
