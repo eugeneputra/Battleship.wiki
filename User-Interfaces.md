@@ -26,6 +26,7 @@ Players will take turns with the computer to launch their weapon. If a ship got 
 ![hit](http://www.mobygames.com/images/shots/l/349137-battleship-game-gear-screenshot-a-hit.png)
 ![flame](http://www.mobygames.com/images/shots/l/349141-battleship-game-gear-screenshot-a-ship-goes-down-in-flames.png)
 
+When the game is finished, a battle report will be shown to the player that shows whether the player has won or lose the battle. A statistics of the hits will also be shown to the player.
 ![report](http://www.mobygames.com/images/shots/l/349142-battleship-game-gear-screenshot-the-battle-report.png)
 
 
