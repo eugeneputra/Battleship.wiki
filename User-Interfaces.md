@@ -1,11 +1,11 @@
-### Intro screen
+## Intro screen
 
 ***
 Title screen
 
 ![front](http://www.mobygames.com/images/shots/l/349132-battleship-game-gear-screenshot-title-screen.png) 
 
-### In-game screen
+## In-game screen
 
 ***
 
@@ -26,7 +26,7 @@ Players will take turns with the computer to launch their weapon. If a ship got 
 ![hit](http://www.mobygames.com/images/shots/l/349137-battleship-game-gear-screenshot-a-hit.png)
 ![flame](http://www.mobygames.com/images/shots/l/349141-battleship-game-gear-screenshot-a-ship-goes-down-in-flames.png)
 
-### End game screen
+## End game screen
 
 ***
 When the game is finished, a battle report will be shown to the player that shows whether the player has won or lose the battle. A statistics of the hits will also be shown to the player.
